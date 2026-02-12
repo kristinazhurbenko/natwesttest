@@ -1,11 +1,10 @@
-package org.natwest.model.responses;
+package org.rest_api.model.responses;
 
-import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-import org.natwest.model.ObjectData;
+import org.rest_api.model.ObjectData;
 
 /**
  * POJO mapping the example response in src/test/resources/payloads/objectResponseBody.json

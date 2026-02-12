@@ -1,4 +1,4 @@
-package org.natwest.util;
+package org.rest_api.util;
 
 import com.fasterxml.jackson.databind.DeserializationFeature;
 import com.fasterxml.jackson.databind.ObjectMapper;
