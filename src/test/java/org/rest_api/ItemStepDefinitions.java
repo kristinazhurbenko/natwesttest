@@ -1,4 +1,4 @@
-package org.natwest;
+package org.rest_api;
 
 import io.cucumber.datatable.DataTable;
 import io.cucumber.java.en.And;
@@ -8,14 +8,14 @@ import io.cucumber.java.en.When;
 import io.restassured.config.HeaderConfig;
 import io.restassured.config.RestAssuredConfig;
 import io.restassured.response.Response;
-import org.natwest.model.requests.AddObjectRequest;
+import org.rest_api.model.requests.AddObjectRequest;
 
 import java.util.List;
 
 import static net.serenitybdd.rest.SerenityRest.given;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.hamcrest.Matchers.equalTo;
-import static org.natwest.configuration.RequestConfiguration.BASE_URL;
+import static org.rest_api.configuration.RequestConfiguration.BASE_URL;
 
 public class ItemStepDefinitions {
     private final AddObjectRequest addObjectRequest = new AddObjectRequest();

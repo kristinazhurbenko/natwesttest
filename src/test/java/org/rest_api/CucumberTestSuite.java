@@ -1,4 +1,4 @@
-package org.natwest;
+package org.rest_api;
 
 
 import org.junit.platform.suite.api.ConfigurationParameter;

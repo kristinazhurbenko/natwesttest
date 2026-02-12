@@ -1,9 +1,9 @@
-package org.natwest.model.requests;
+package org.rest_api.model.requests;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-import org.natwest.model.ObjectData;
+import org.rest_api.model.ObjectData;
 
 // Root payload object corresponding to src/test/resources/payloads/objectRequestBody.json
 @Data
